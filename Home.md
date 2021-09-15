@@ -2,14 +2,13 @@
 
 # 👎 Problema
 
-La situacion pandemica despojo a los espectadores de poder ir a ver a sus equipos a las canchas y de alentar a su seleccion. La vuelta a las canchas
-es un proceso que requiere planificacion y distribucion de los cupos brindados debido al aforo de manera equitativa.
+La situación epidemiológica despojó a los espectadores de poder ir a ver a sus equipos jugar y alentarlos. Hoy en día, la vuelta de los hinchas para ver en vivo a su equipo, es un proceso que requiere planificación y distribución. Para preservar los cuidados necesarios por la pandemia y que la gente pueda volver a ver los espectáculos del deporte, se estableció un aforo para que todo se equilibre en esta nueva normalidad.
 
 
-# 🙌 Solucion
+# 🙌 Solución
 
-Mi Entradita es una aplicacion de gestion y organizacion de venta de entradas para eventos deportivos, ofrece una interfaz con un scanner de codigos QR que no requiere personal para asi evitar el contacto, capaz de auto-organizar los cupos disponibles y brindar la posibilidad a los usuarios de anotarse para asisitir a los partidos de sus equipos favoritos.
+Mi Entradita es una aplicacion de gestión y organización de reserva de entradas para eventos deportivos, ofreciendo a los espectadores el poder de reservar su lugar en el predio donde quiera ir a ver a un equipo, brindándole así, la posibilidad de llevar su entrada al partido y, a través de una interfaz automática, poder efectivamente entrar a ver el espectáculo deportivo.
 
 # 💪 Diferencial
 
-A diferencia de aplicaciones como Turni.to, Mi Entradita posee una interfaz inteligente que es capaz de funcionar de manera autonoma con solamente una computadora y una camara web.
+Mi Entradita ofrece a su vez a la asociación deportiva, una interfaz para poder gestionar todo lo relacionado con los equipos, partidos, entradas y usuarios. Además, es lo más amigable posible para que cualquier hincha pueda reservar su lugar en el predio deportivo para ver el show que desea. Además, posee una interfaz inteligente que es capaz de funcionar de manera autónoma para gestionar la entrada de espectadores al predio con simplemente una computadora para procesar información y una camara web para escanear las entradas de los hinchas.
