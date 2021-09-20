@@ -7,6 +7,7 @@
 
 - Desarrollo Backend: 
   - Kotlin como lenguaje de programacion.
+  - JPA Hibernate como herramienta de persistencia
   - Spring Boot:
      - Como controlador web.
      - Como core container para inyeccion de dependencias.
@@ -15,6 +16,5 @@
      - AOP: Programacion orientada a aspectos.
 
 - Persistencia de datos: 
-  - JPA Hibernate como herramienta de persistencia
   - Postgress SQL como base de datos principal.
   - H2 como base de datos secundaria.
