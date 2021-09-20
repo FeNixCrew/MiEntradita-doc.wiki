@@ -1,7 +1,10 @@
 # Caso de uso
 
-![caso-de-uso-entrega-1](https://github.com/FeNixCrew/MiEntradita-doc/blob/b8fdd48462cb400f4c8811c907214028bff3dfe4/imagenes/Casos%20de%20uso/Caso%20de%20uso%20entrega%200.jpg)
-- Espectador:
-  - **Ver entradas reservadas:** en la pestaña TICKETS con su horario, fecha y codigo QR correspondiente.
-- Admin:
-  - **Escanear Entradas:** con un scanner de codigos QR ubicado en la pestaña SCANNER.
+![caso-de-uso-entrega-1](https://github.com/FeNixCrew/MiEntradita-doc/blob/main/imagenes/Casos%20de%20uso/casos_de_uso_PoC.png?raw=true)
+- Como _espectador_ quiero _ver mis entradas reservadas_ para _visualizar la información del partido y poder descargar las entradas_:
+  - El espectador ingresa a MiEntradita.
+  - El sistema busca las entradas de partidos que aun no se jugaron.
+  - El sistema muestra las entradas del espectador.
+- Como _scanner_ quiero _validar entradas_ para _mostrarle al espectador si puede o no ingresar al predio_:
+  - Un espectador muestra su entrada.
+  - El sistema valida la entrada y muestra el resultado.
