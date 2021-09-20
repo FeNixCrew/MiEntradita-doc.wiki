@@ -1,4 +1,4 @@
-![mi-entradita-logo](https://github.com/FeNixCrew/MiEntradita-doc/blob/main/imagenes/mi-entradita-logo.png?raw=true)
+![mi-entradita-logo](https://github.com/FeNixCrew/MiEntradita-doc/blob/62458b0fb680644f4d2932b603b1c6647f56557a/imagenes/background.png)
 
 # 👎 Problema
 
