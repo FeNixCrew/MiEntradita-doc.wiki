@@ -1,3 +1,0 @@
-- Persistencia de datos: PostgreSQL.
-- Desarrollo Backend: Kotlin, Springboot. 
-- Desarrollo Frontend: React.JS, Material UI
