@@ -1,4 +1,4 @@
-# Caso de uso
+# Casos de uso
 
 ![caso-de-uso-entrega-1](https://github.com/FeNixCrew/MiEntradita-doc/blob/main/imagenes/Casos%20de%20uso/casos_de_uso_PoC.png?raw=true)
 - Como _espectador_ quiero _ver mis entradas reservadas_ para _visualizar la información del partido y poder descargar las entradas_:
