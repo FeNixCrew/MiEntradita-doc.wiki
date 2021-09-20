@@ -1,8 +1,20 @@
 ![stack](https://github.com/FeNixCrew/MiEntradita-doc/blob/main/imagenes/stack_tecnologico.png?raw=true)
 
+- Desarrollo Frontend: 
+  - React JS como framework de cabecera.
+  - Material UI para el diseño.
 
-- Desarrollo Frontend: ...
 
-- Desarrollo Backend: ...
+- Desarrollo Backend: 
+  - Kotlin como lenguaje de programacion.
+  - Spring Boot:
+     - Como controlador web.
+     - Como core container para inyeccion de dependencias.
+     - Como framework de testing.
+     - Como facilitador del acceso a datos.
+     - AOP: Programacion orientada a aspectos.
 
-- Persistencia de datos: ...
+- Persistencia de datos: 
+  - JPA Hibernate como herramienta de persistencia
+  - Postgress SQL como base de datos principal.
+  - H2 como base de datos secundaria.
