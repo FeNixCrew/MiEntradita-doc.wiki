@@ -1,7 +1,7 @@
 ![stack](https://github.com/FeNixCrew/MiEntradita-doc/blob/main/imagenes/stack_tecnologico.png?raw=true)
 
 - Desarrollo Frontend: 
-  - React JS como framework de cabecera.
+  - React JS como framework de desarrollo.
   - Material UI para el diseño.
 
 
@@ -13,7 +13,6 @@
      - Como core container para inyeccion de dependencias.
      - Como framework de testing.
      - Como facilitador del acceso a datos.
-     - AOP: Programacion orientada a aspectos.
 
 - Persistencia de datos: 
   - Postgress SQL como base de datos principal.
