@@ -5,6 +5,6 @@
   - El espectador ingresa a MiEntradita.
   - El sistema busca las entradas de partidos que aun no se jugaron.
   - El sistema muestra las entradas del espectador.
-- Como _scanner_ quiero _validar entradas_ para _mostrarle al espectador si puede o no ingresar al predio_:
+- Como _escaneador_ quiero _validar entradas_ para _que el espectador sepa si puede o no ingresar al partido_:
   - Un espectador muestra su entrada.
   - El sistema valida la entrada y muestra el resultado.
