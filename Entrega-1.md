@@ -22,7 +22,7 @@
   - El administrador lo completa y clickea en el botón 'crear partido'.
   - El sistema guarda el partido creado.
 
-- Como _administrador_ quiero _poder buscar proximos partidos de un equipo_ para _saber los próximos encuentros que tiene cargados_
+- Como _administrador_ quiero _poder buscar próximos partidos de un equipo_ para _saber los próximos encuentros que tiene cargados_
   - El administrador se loguea.
   - El sistema muestra pantalla con buscador en el inicio.
   - El administrador tipea el nombre del equipo.
@@ -32,4 +32,4 @@
   - El administrador busca partidos.
   - El sistema le muestra los partidos.
   - El administrador clickea en el botón 'detalles de partido'.
-  - El sistema muestra una modal con los detalles del partido.
+  - El sistema muestra una ventana modal con los detalles del partido.
