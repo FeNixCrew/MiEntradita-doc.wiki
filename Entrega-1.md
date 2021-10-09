@@ -4,7 +4,7 @@
 
 ## Nuevos
 
-- Como _espectador_ quiero _poder buscar proximos partidos de un equipo_ para _saber sus próximos encuentros_
+- Como _espectador_ quiero _poder buscar próximos partidos de un equipo_ para _saber sus próximos encuentros_
   - El espectador clickea sobre la lupa en la navegación.
   - El sistema muestra pantalla con buscador.
   - El espectador tipea el nombre del equipo.
@@ -14,7 +14,7 @@
   - El espectador busca partidos.
   - El sistema le muestra los partidos.
   - El espectador clickea en el botón 'detalles de partido'.
-  - El sistema muestra una modal con los detalles del partido.
+  - El sistema muestra un modal con los detalles del partido.
 
 - Como _administrador_ quiero _poder crear partidos_ para _cargar un partido próximo en la aplicación_
   - El administrador clickea en el '+' sobre la navegación.
