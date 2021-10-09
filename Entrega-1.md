@@ -14,7 +14,7 @@
   - El espectador busca partidos.
   - El sistema le muestra los partidos.
   - El espectador clickea en el botón 'detalles de partido'.
-  - El sistema muestra un modal con los detalles del partido.
+  - El sistema muestra una ventana modal con los detalles del partido.
 
 - Como _administrador_ quiero _poder crear partidos_ para _cargar un partido próximo en la aplicación_
   - El administrador clickea en el '+' sobre la navegación.
