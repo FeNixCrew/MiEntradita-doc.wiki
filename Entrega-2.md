@@ -26,15 +26,16 @@
   - El administrador lo completa y clickea en el botón 'crear equipo'.
   - El sistema guarda el partido creado.
 
+- Como _escaneador_ quiero _elegir un partido_ para _sólo validar entradas que pertenezcan al mismo_
+  - El escaneador se loguea en el sistema.
+  - El sistema muestra los partidos que se juegan ese día.
+  - El escaneador elige un partido.
+  - El sistema carga la pantalla con el scanner de QR y la opción de poder cambiar el partido seleccionado.
 
 ## Modificados
 - Como _escaneador_ quiero _validar entradas_ para _que el espectador sepa si puede o no ingresar al partido_
-  - [Nuevo] El escaneador se loguea en el sistema.
-  - [Nuevo] El sistema muestra los partidos que se juegan ese día.
-  - [Nuevo] El escaneador elige un partido.
-  - [Nuevo] El sistema carga la pantalla con el scanner de QR.
   - Un espectador muestra su entrada en formato QR.
-  - [Modificado] El sistema valida la entrada, _chequea que pertenezca al partido seleccionado_ y _entonces_ muestra el resultado.
+  - [Modificado] El sistema _chequea que la entrada pertenezca al partido seleccionado_ , valida la entrada y muestra el resultado.
 
 - Como _espectador_ quiero _poder buscar próximos partidos de un equipo_ para _saber sus próximos encuentros_
   - El espectador clickea sobre la lupa en la navegación.
