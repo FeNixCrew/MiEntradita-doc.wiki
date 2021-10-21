@@ -24,7 +24,7 @@
   - El administrador clickea en 'escudo con +' sobre la navegación.
   - El sistema muestra formulario para crear equipo.
   - El administrador lo completa y clickea en el botón 'crear equipo'.
-  - El sistema guarda el partido creado.
+  - El sistema guarda el equipo creado.
 
 - Como _escaneador_ quiero _elegir un partido_ para _sólo validar entradas que pertenezcan al mismo_
   - El escaneador se loguea en el sistema.
