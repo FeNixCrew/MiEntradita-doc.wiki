@@ -18,7 +18,7 @@
   - El usuario clickea en 'reservar entrada'.
   - El sistema muestra una ventana modal de confirmación de reserva de entrada.
   - El espectador clickea en 'aceptar'.
-  - El sistema muestra cierra las ventanas modales y muestra un snackbar con el resultado de reservar entrada para ese partido.
+  - El sistema muestra un snackbar con el resultado de reservar la entrada.
 
 - Como _administrador_ quiero _poder crear equipos_ para _administrar mejor los partidos_
   - El administrador clickea en 'escudo con +' sobre la navegación.
