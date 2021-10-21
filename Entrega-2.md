@@ -33,12 +33,13 @@
   - El sistema carga la pantalla con el scanner de QR y la opción de poder cambiar el partido seleccionado.
 
 ## Modificados
-- Como _escaneador_ quiero _validar entradas_ para _que el espectador sepa si puede o no ingresar al partido_
-  - Un espectador muestra su entrada en formato QR.
-  - [Modificado] El sistema _chequea que la entrada pertenezca al partido seleccionado_ , valida la entrada y muestra el resultado.
 
 - Como _espectador_ quiero _poder buscar próximos partidos de un equipo_ para _saber sus próximos encuentros_
   - El espectador clickea sobre la lupa en la navegación.
   - El sistema muestra pantalla con buscador.
   - El espectador tipea el nombre del equipo.
   - [Modificado] El sistema le muestra los partidos que matchean con lo tipeado _y se muestra si tiene reservada una entrada para ese partido_.
+
+- Como _escaneador_ quiero _validar entradas_ para _que el espectador sepa si puede o no ingresar al partido_
+  - Un espectador muestra su entrada en formato QR.
+  - [Modificado] El sistema _chequea que la entrada pertenezca al partido seleccionado_ , valida la entrada y muestra el resultado.
