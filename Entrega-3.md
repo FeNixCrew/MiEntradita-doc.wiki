@@ -34,7 +34,7 @@
   - El espectador clickea sobre opción de búsqueda en la navegación.
   - El sistema muestra pantalla con buscador.
   - El espectador tipea el nombre del equipo.
-  - **[Modificado]** El sistema le muestra los partidos que matchean con lo tipeado _y se muestra la disponibilidad de entradas de cada partido_.
+  - **[Modificado]** El sistema le muestra los partidos que matchean con lo tipeado _con se muestra la disponibilidad de entradas de cada uno_.
 
 - Como _administrador_ quiero _poder crear partidos_ para _cargar un partido próximo en la aplicación_
   - El administrador clickea sobre la opción de crear partidos en la navegación.
