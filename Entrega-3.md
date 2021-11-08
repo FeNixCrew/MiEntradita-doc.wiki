@@ -1,5 +1,5 @@
 # Casos de uso
-**[[HACER EL DIAGRAMA DE CASOS DE USO]]**
+**[[SUBIR EL DIAGRAMA DE CASOS DE USO]]**
 
 ## Nuevos
 
