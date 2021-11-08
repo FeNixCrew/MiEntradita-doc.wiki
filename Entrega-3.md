@@ -44,6 +44,6 @@
 
 - Como _administrador_ quiero _poder buscar partidos de un equipo_ para _saber los encuentros que posee_
   - El administrador se loguea.
-  - **[Modificado]** El sistema muestra pantalla con buscador en su home, _con la posibilidad de poder filtrar los partidos por terminados o no_.
-  - **[Modificado]** El administrador tipea el nombre del equipo _y elige el filtro deseado_.
-  - **[Modificado]** El sistema muestra los partidos que matchean con lo tipeado _y filtrado_.
+  - **[Modificado]** El sistema muestra pantalla con buscador de partidos por equipo en su home, _pudiendo filtrarlos por terminados o no_.
+  - **[Modificado]** El administrador _busca según su necesidad_.
+  - **[Modificado]** El sistema muestra los partidos _que cumplieron los criterios_.
