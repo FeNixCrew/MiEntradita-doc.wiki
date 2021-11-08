@@ -3,7 +3,7 @@
 
 ## Nuevos
 
-- Como _espectador_ quiero _tener un equipo favorito_ para _saber ser notificado de sus nuevos partidos y poder acceder rápidamente a sus encuentros_
+- Como _espectador_ quiero _tener equipo favorito_ para _ser notificado de sus nuevos partidos y poder acceder rápidamente a sus encuentros_
   - El espectador clickea sobre la opción de buscar partidos por equipo en la navegación.
   - El espectador busca un equipo.
   - El sistema muestra resultados.
