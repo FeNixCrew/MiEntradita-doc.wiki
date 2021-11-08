@@ -46,4 +46,4 @@
   - El administrador se loguea.
   - **[Modificado]** El sistema muestra pantalla con buscador en su home, _con la posibilidad de poder filtrar los partidos por terminados o no_.
   - **[Modificado]** El administrador tipea el nombre del equipo _y elige el filtro deseado_.
-  - **[Modificado]** El sistema le muestra los partidos que matchean con lo tipeado _y filtrado_.
+  - **[Modificado]** El sistema muestra los partidos que matchean con lo tipeado _y filtrado_.
