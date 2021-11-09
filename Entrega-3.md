@@ -14,7 +14,7 @@
   - El espectador visualiza en su home los partidos de su equipo favorito.
   - El sistema notificará vía correo al espectador ante la carga de nuevos partidos de dicho equipo.
 
-- Como _administrador_ quiero _ver la asistencia de partidos_ para _tener un control, buscar un espectadores y descargar la información_
+- Como _administrador_ quiero _gestionar la asistencia de partidos_ para _tener un control, búsqueda y descarga de la información_
   - El adminisitrador entra al buscador y busca un partido por equipo.
   - El sistema muestra los resultados.
   - El administrador clickea sobre la opción de asistencias en la tarjeta del partido deseado.
