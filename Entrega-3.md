@@ -19,8 +19,11 @@
   - El sistema muestra los resultados.
   - El administrador clickea sobre la opción de asistencias en la tarjeta del partido deseado.
   - El sistema carga la asistencia de espectadores de dicho partido paginadas y con la opción de descargar la información de asistencia.
-  - El administrador puede filtrarlos por un DNI en particular que desee.
+  - El administrador puede filtrar a los espectadores escribiendo un DNI buscado.
   - El sistema filtra los resultados correspondientemente.
+  - El administrador clickea en la opción de exportar.
+  - El sistema muestra un modal con las distintas opciones para exportar toda la información.
+  - El administrador elige la opción más conveniente para descargarla.
 
 ## Modificados
 
