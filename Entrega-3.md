@@ -1,5 +1,5 @@
 # Casos de uso
-**[[SUBIR EL DIAGRAMA DE CASOS DE USO]]**
+![casos_de_uso_entrega_3](https://github.com/FeNixCrew/MiEntradita-doc/blob/main/imagenes/Casos%20de%20uso/casos_de_uso_entrega_3.png?raw=true)
 
 ## Nuevos
 
