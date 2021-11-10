@@ -10,7 +10,7 @@
   - El espectador clickea sobre el nombre de un equipo.
   - El sistema le muestra los detalles del equipo en un modal, con la opción de marcarlo como favorito.
   - El espectador clickea sobre dicha opción.
-  - El sistema, guarda a ese equipo como favorito del espectador.
+  - El sistema guarda a ese equipo como favorito del espectador.
   - El espectador visualiza en su home los partidos de su equipo favorito.
   - El sistema notificará vía correo al espectador ante la carga de nuevos partidos de dicho equipo.
 
