@@ -16,4 +16,5 @@
 
 - Persistencia de datos: 
   - Postgress SQL como base de datos principal.
+  - Redis como base de datos para encapsular tareas asincrónicas.
   - H2 como base de datos secundaria.
