@@ -17,7 +17,7 @@
 - Como _administrador_ quiero _gestionar la asistencia de partidos_ para _tener un control, búsqueda y descarga de la información_
   - El adminisitrador entra al buscador y busca un partido por equipo.
   - El sistema muestra los resultados.
-  - El administrador clickea sobre la opción de asistencias en la tarjeta del partido deseado.
+  - El administrador clickea sobre la opción de asistencias sobre el partido deseado.
   - El sistema carga la asistencia de espectadores de dicho partido paginadas y con la opción de descargar la información de asistencia.
   - El administrador puede filtrar a los espectadores escribiendo un DNI buscado.
   - El sistema filtra los resultados correspondientemente.
