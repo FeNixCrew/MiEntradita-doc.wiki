@@ -23,7 +23,7 @@
   - El sistema filtra los resultados correspondientemente.
   - El administrador clickea en la opción de exportar.
   - El sistema muestra un modal con las distintas opciones para exportar toda la información.
-  - El administrador elige la opción más conveniente para descargarla.
+  - El administrador elige la opción deseada y la descarga.
 
 ## Modificados
 
