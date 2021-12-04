@@ -1,1 +1,1 @@
-![Diagrama de objetos](https://github.com/FeNixCrew/MiEntradita-doc/blob/main/imagenes/diagrama_de_objetos.png?)
+![Diagrama de objetos](https://github.com/FeNixCrew/MiEntradita-doc/blob/main/imagenes/diagrama_de_objetos_final.png?)
