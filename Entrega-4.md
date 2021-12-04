@@ -1,5 +1,5 @@
 # Casos de uso
-[[ Insertar foto ]]
+![casos_de_uso_entrega_4](https://github.com/FeNixCrew/MiEntradita-doc/blob/main/imagenes/Casos%20de%20uso/casos_de_uso_entrega_4.png?raw=true)
 
 ## Nuevos
 
